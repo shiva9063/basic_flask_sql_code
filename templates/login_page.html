@@ -1,0 +1,22 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='login.css')}}">
+</head>
+<body>
+    <form class="form" action="login" method="POST">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name">
+        <br>
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" name="mobile" id="mobile" pattern="[0-9]{10}" maxlength="10" required >
+        <br>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" pattern="[A-Z][A-Za-z0-9@#$]{7,}">
+        <br>
+        <button>submit</button>
+    </form>
+</body>
+</html>

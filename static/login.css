@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    height: 100vh;                 /* full screen height */
+    display: flex;                 /* use flexbox */
+    justify-content: center;       /* center horizontally */
+    align-items: center;           /* center vertically */
+    background-color: #f0f8ff;
+}
+
+.form {
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+    width: 300px;                  /* fixed width for better centering */
+    text-align: center;
+}
+
+/* style inputs and buttons inside .form */
+.form input,
+.form button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* button styles */
+.form button {
+    background: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.form button:hover {
+    background: #0056b3;
+}
